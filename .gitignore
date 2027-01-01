@@ -1,0 +1,17 @@
+# 依赖与 Hexo 缓存
+node_modules/
+db.json
+*.log
+
+# 构建产物
+public/
+.deploy*/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 多环境配置（需要时保留，不需要可删）
+_multiconfig.yml
